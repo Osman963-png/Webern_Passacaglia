@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.wav
+*.gif
+*.png
+webern_3d.html
+.DS_Store
